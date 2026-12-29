@@ -4,4 +4,4 @@
 
 - `index.html`：ページ本体（スマホ・パソコン共通）
 - `img/`：写真
-- `nagoya/`・`fukuoka/`：名古屋・福岡のページから開いた時の見え方
+- `index.html` は全体のページ、`nagoya/`・`fukuoka/` は名古屋発・福岡発で見た時の見え方
